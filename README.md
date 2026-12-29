@@ -24,26 +24,56 @@
 ### 🧰 Tools & Technologies
 
 <p align="center">
+
+  <!-- AWS -->
   <img src="https://img.icons8.com/color/48/000000/amazon-web-services.png" alt="AWS" title="AWS"/>
+
+  <!-- Terraform -->
   <img src="https://img.icons8.com/color/48/000000/terraform.png" alt="Terraform" title="Terraform"/>
+
+  <!-- Docker -->
   <img src="https://img.icons8.com/color/48/000000/docker.png" alt="Docker" title="Docker"/>
+
+  <!-- Kubernetes -->
   <img src="https://img.icons8.com/color/48/000000/kubernetes.png" alt="Kubernetes" title="Kubernetes"/>
+
+  <!-- Jenkins -->
   <img src="https://img.icons8.com/color/48/000000/jenkins.png" alt="Jenkins" title="Jenkins"/>
+
+  <!-- Git -->
   <img src="https://img.icons8.com/color/48/000000/git.png" alt="Git" title="Git"/>
+
+  <!-- GitLab -->
   <img src="https://img.icons8.com/color/48/000000/gitlab.png" alt="GitLab" title="GitLab"/>
+
+  <!-- Linux -->
   <img src="https://img.icons8.com/color/48/000000/linux.png" alt="Linux" title="Linux"/>
+
+  <!-- VS Code -->
   <img src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png" alt="VS Code" title="VS Code"/>
 
-  <!-- AWS ECS -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="48" alt="Amazon ECS" title="Amazon ECS"/>
-
-  <!-- AWS ECR -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="48" alt="Amazon ECR" title="Amazon ECR"/>
-
+  <!-- Prometheus -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" width="48" height="48" alt="Prometheus" title="Prometheus"/>
+
+  <!-- Grafana -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="48" height="48" alt="Grafana" title="Grafana"/>
+
+  <!-- ArgoCD -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" width="48" height="48" alt="ArgoCD" title="ArgoCD"/>
+
+  <!-- OpenTofu -->
   <img src="https://avatars.githubusercontent.com/u/147495755?s=48&v=4" width="48" height="48" alt="OpenTofu" title="OpenTofu"/>
+
+</p>
+
+<p align="center">
+
+  <!-- Amazon ECS -->
+  <img src="https://img.shields.io/badge/Amazon_ECS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon ECS" title="Amazon ECS"/>
+
+  <!-- Amazon ECR -->
+  <img src="https://img.shields.io/badge/Amazon_ECR-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon ECR" title="Amazon ECR"/>
+
 </p>
 
 ---
@@ -68,17 +98,19 @@
 ### 🌐 Connect With Me
 
 <p align="center">
+
   <a href="https://linkedin.com/in/chinmay-kumar-panda" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
   </a>
 
-  <a href="mailto:chinmaykumarpanda6@gmail.com" target="_blank">
+  <a href="mailto:chinmaykumarpanda6@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 
   <a href="https://github.com/ChinmayKumarPanda" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
+
 </p>
 
 ---
